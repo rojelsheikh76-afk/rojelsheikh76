@@ -35,6 +35,7 @@ const rojelSheikh = {
 **Languages**
 
 <img src="https://skillicons.dev/icons?i=java" alt="Java"/>
+<img src="https://skillicons.dev/icons?i=html" alt="Html"/>
 
 ---
 
