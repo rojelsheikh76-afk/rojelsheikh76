@@ -36,7 +36,7 @@ const rojelSheikh = {
 
 <img src="https://skillicons.dev/icons?i=java" alt="Java"/>
 <img src="https://skillicons.dev/icons?i=html" alt="Html"/>
-
+<img src="https://skillicons.dev/icons?i=css" alt="Css"/>
 ---
 
 ### 📊 GitHub Stats
